@@ -1,0 +1,2 @@
+-keep class androidx.datastore.preferences.** { *; }
+-keep class androidx.room.RoomDatabase_Impl
