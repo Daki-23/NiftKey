@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenBoard Pro</string>
+    <string name="ime_name">OpenBoard Pro Keyboard</string>
+    <string name="settings_title">OpenBoard Pro Settings</string>
+    <string name="subtype_english_us">English (US)</string>
+    <string name="keyboard_placeholder">OpenBoard Pro keyboard is initialized.\nKey rendering and input logic arrive in Phase 2.</string>
+    <string name="settings_category_general">General</string>
+    <string name="settings_placeholder_title">Settings scaffold is ready</string>
+    <string name="settings_placeholder_summary">Additional typing, gesture, and privacy controls will be added in later phases.</string>
+</resources>

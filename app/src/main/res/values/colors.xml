@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="openboard_surface">#1E1E1E</color>
+    <color name="openboard_on_surface">#FFFFFF</color>
+    <color name="openboard_surface_variant">#2A2A2A</color>
+    <color name="openboard_primary">#4D8DFF</color>
+</resources>
